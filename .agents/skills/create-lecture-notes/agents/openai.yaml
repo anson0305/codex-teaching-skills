@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Lecture Notes"
+  short_description: "Build cited Markdown lectures with useful visuals"
+  default_prompt: "Use $create-lecture-notes to create a focused, reusable Markdown lecture with verified sources and purposeful visuals when they improve understanding."

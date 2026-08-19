@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teaching"
+  short_description: "Route learning around your context and outcome"
+  default_prompt: "Use $teaching to first understand my current context and desired outcome, then guide me through one focused learning stage at a time."

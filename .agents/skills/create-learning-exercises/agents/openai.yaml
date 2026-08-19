@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Learning Exercises"
+  short_description: "Build scaffolded exercises with separate solutions"
+  default_prompt: "Use $create-learning-exercises to create a focused exercise set with separate hints and solutions."

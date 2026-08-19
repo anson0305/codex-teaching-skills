@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Real-World Project"
+  short_description: "Design practical portfolio projects"
+  default_prompt: "Use $create-real-world-project to design a practical learner-led portfolio project."

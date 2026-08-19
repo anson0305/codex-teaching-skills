@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare Learning Materials"
+  short_description: "Curate free, trustworthy learning sources in order"
+  default_prompt: "Use $prepare-learning-materials to find and organize free learning materials for my current level and goal."
