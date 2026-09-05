@@ -29,7 +29,9 @@ Base prerequisite status on supplied or demonstrated evidence. Do not mark an un
 
 Match the learner's language. For Cantonese notes, write natural Cantonese while preserving standard English technical terms and defining them on first use.
 
-Default to portable GitHub-compatible Markdown and relative asset paths when the learner does not specify a renderer. Do not ask a separate renderer question unless the answer changes the visual format.
+Default to portable GitHub-compatible Markdown as the editable source and use relative asset paths when the learner does not specify a renderer. Markdown supports images, but a viewer may not render local relative assets when the note is separated from its `images/` folder. Keep the note and assets together as a course folder or repository.
+
+Offer a PDF reading export when the learner needs a portable, printable, image-stable copy, or when their chosen viewer cannot render the Markdown assets. Keep Markdown as the source of truth: do not replace it with PDF. Create the PDF only after the lecture content and visuals are approved, unless the learner explicitly asks for it earlier. When creating a PDF, load and follow the `pdf` skill, embed the selected images, and visually inspect the rendered pages before delivery.
 
 Use the approved free sources. If the request lacks reliable materials and depends on current versions, standards, security guidance, or APIs, route to `prepare-learning-materials` instead of performing a full research stage here. Perform only narrow verification needed to keep an already scoped note accurate.
 
@@ -83,6 +85,21 @@ Start from `assets/lecture-note-template.md` and maintain one primary learning o
 10. Cite the approved free sources near version-sensitive or non-obvious claims and list them at the end.
 
 Skip a template section when it is irrelevant. Never add filler to satisfy the template.
+
+## Explain Core Concepts in Depth
+
+Use `關鍵術語` only as a compact orientation aid. It is not a substitute for teaching a concept. For every term or mechanism essential to the primary learning outcome, create a clearly named subsection in the concept breakdown and explain the applicable parts of:
+
+- an accurate definition in the lecture's context
+- the problem it solves and why it exists
+- its role and relationship to the other components
+- the mechanism, causally and step by step
+- one concrete code, request, or system-flow example
+- a misconception, trade-off, limit, or failure boundary
+
+Explain cause and effect, not just labels or syntax. A reader should be able to answer what would change or fail if the concept were absent or used incorrectly. Use a small retrieval or near-transfer question when it helps confirm the explanation.
+
+Do not use a single descriptive paragraph as the complete explanation of a core concept. Do not add artificial word-count targets: depth comes from explaining the mechanism, reason, and boundary. If several concepts each need this level of explanation and do not share one learning outcome, split them into separate lectures.
 
 ## Use Visuals Deliberately
 
@@ -156,6 +173,7 @@ After creating a lecture, report:
 - any visual files created, their final prompts or sources, generation mode, inspection status, and attribution or licence
 - the next planned lecture, if applicable
 - whether the material is ready for `create-learning-exercises`
+- whether a PDF reading export was requested or is a useful next step; if created, report its path and visual inspection status
 
 Pause for review. Do not automatically create exercises or a project.
 
@@ -169,6 +187,9 @@ Before returning, confirm:
 - a conjunction-heavy title was examined and justified or split
 - prerequisite labels reflect evidence rather than assumptions
 - the mental model precedes unnecessary detail
+- every core concept has a substantive explanation beyond its glossary entry, including its purpose and mechanism where applicable
+- core concepts use a concrete example and meaningful boundary or misconception where applicable
+- a PDF, when requested, was generated from the approved Markdown and visually inspected with all intended images embedded
 - examples match the learner's level and stated context
 - version-sensitive claims and source links are current and explicit
 - every visual has a distinct teaching purpose and uses the simplest suitable format
